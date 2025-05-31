@@ -37,6 +37,7 @@ Each Wiki page dives into a category of problems, explaining key concepts and li
 
 - [GitHub Repo](https://github.com/amargupta28/leetCode)  
 - [LeetCode Website](https://leetcode.com)  
+- [LeetCode Profile 1](https://leetcode.com/u/28amargupta06/)
 
 ---
 
